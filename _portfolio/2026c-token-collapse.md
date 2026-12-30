@@ -23,6 +23,8 @@ links:
 
 {% include project-video.html src="/assets/videos/token-collapse.mp4" poster="/assets/images/portfolio/token-collapse-title.jpg" %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>Graph soft prompting (e.g. G-Retriever) feeds a graph to an LLM as a learned "graph token". Good QA accuracy is taken as proof that the LLM uses the graph.</p><p><span class="tldr__k">Idea</span>Measure the graph tokens directly. They collapse: almost the same token for every question (cosine 0.996), and a learned constant that never sees the graph works just as well.</p><p><span class="tldr__k">Result</span>Alignment must be tested, not inferred from accuracy. Our two-stage pipeline keeps graph tokens informative (cosine 0.142).</p></div>
 
 <div class="stat-row">
@@ -72,3 +74,5 @@ But **token variability alone does not prove that the model uses graph informati
 - **June 2026:** talk on token collapse at ISTI-CNR, Pisa ([news]({{ '/news/2026/06/token-collapse-talk-pisa/' | relative_url }})).
 - **October 2026:** preprint released on arXiv.
 - **December 2026:** accepted at **ICLR 2027** ([news]({{ '/news/2026/12/token-collapse-iclr-2027/' | relative_url }})).
+
+</details>

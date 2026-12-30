@@ -1,0 +1,5 @@
+{%- comment -%} Link buttons of a news post (front matter `buttons`), always visible. {%- endcomment -%}
+{%- assign bs = include.post.buttons -%}
+{%- if bs and bs.size > 0 -%}
+<div class="news-buttons">{% for b in bs %}<a class="btn btn--small {% if forloop.first %}btn--primary{% else %}btn--inverse{% endif %}" href="{% if b.url contains '://' %}{{ b.url }}{% else %}{{ b.url | relative_url }}{% endif %}">{{ b.label }}</a>{% endfor %}</div>
+{%- endif -%}

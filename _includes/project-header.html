@@ -8,3 +8,4 @@
 <div class="proj-links">
 {% for l in page.links %}<a class="btn {% if forloop.first %}btn--primary{% else %}btn--inverse{% endif %}" href="{{ l.url }}"><i class="{{ l.icon | default: 'fas fa-link' }}"></i> {{ l.name }}</a>{% endfor %}
 </div>
+{% if page.excerpt %}<p class="proj-lead">{{ page.excerpt | strip_html }}</p>{% endif %}

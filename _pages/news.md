@@ -13,8 +13,12 @@ classes: wide
   <div class="news-item__date">{{ post.date | date: "%B %Y" }}</div>
   <h3 class="news-item__title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
   <div class="news-item__body">
+    {% if post.summary %}<p>{{ post.summary }}</p>
+    <details class="more"><summary></summary>
     {{ post.content }}
+    </details>{% else %}{{ post.content }}{% endif %}
   </div>
+  {% include news-buttons.html post=post %}
   {% if post.photos and post.photos.size > 0 %}
   <a class="photo-strip" href="{{ post.url | relative_url }}" aria-label="Photos: {{ post.title }}">
     {% for ph in post.photos limit:4 %}

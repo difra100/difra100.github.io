@@ -26,6 +26,8 @@ links:
 
 {% include project-video.html src="/assets/videos/pt-rag.mp4" poster="/assets/images/portfolio/pt-rag-title.jpg" %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>To predict how a cell responds to a gene perturbation, extra knowledge about related perturbations should help, but naive retrieval actually <em>hurts</em> (Pearson on DEGs drops from 0.62 to 0.40).</p><p><span class="tldr__k">Idea</span>PT-RAG, the first differentiable RAG for this task: it <em>learns</em>, end-to-end, which perturbations to retrieve for the specific cell state.</p><p><span class="tldr__k">Result</span>−10.7% Wasserstein-2 distance over the same generator without retrieval, and it improves two different generator backbones.</p></div>
 
 <div class="stat-row">
@@ -67,3 +69,5 @@ We evaluated PT-RAG on two backbones (a STATE-style generator used as a frozen r
 - **September 2026:** the extended version, with more backbones and harder tasks, was accepted to the **NeurIPS 2026 main track** ([news]({{ '/news/2026/09/neurips-2026-accepted/' | relative_url }})).
 - **September 2026:** invited talk *"RAG Beyond NLP: Learning Relevant Context for Cellular Prediction"* at GMTD 2026, University of Cambridge ([news]({{ '/news/2026/09/cambridge-gmtd-talk/' | relative_url }})).
 - **December 2026:** presented at NeurIPS 2026 in Sydney with Andrea Rubbi and Rishabh Jain ([news]({{ '/news/2026/12/neurips-2026-sydney/' | relative_url }})).
+
+</details>

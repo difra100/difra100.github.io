@@ -9,6 +9,10 @@ photos:
     alt: "Graph Neural RAG talk, University of Cambridge"
   - src: /assets/images/news/cambridge-talk-2.png
     alt: "Graph Neural RAG talk, University of Cambridge"
+summary: "My first talk, at the Computer Lab, on GNNs for GraphRAG."
+buttons:
+  - label: "Slides and video"
+    url: "https://drive.google.com/drive/folders/1-iSYi5BosQXLz7sjYqvQtFQxzs83nxgx?usp=drive_link"
 ---
 
 On April 9th, I gave a talk at the Computer Lab of the University of Cambridge entitled: **Graph Neural RAG: On the Opportunities and Challenges of GNNs for GraphRAG, from Multi-Hop Question Answering to Perturbation Modelling**.
@@ -18,5 +22,3 @@ I discussed the line of research I worked on in the past months at the Universit
 I also propose how these limitations can be plausibly overcome, and the related **research opportunities** for the GNN, GraphRAG, and Graph Foundation Models communities.
 
 This was my first talk, and I am honored to have given it at such a prestigious university.
-
-[Slides and video](https://drive.google.com/drive/folders/1-iSYi5BosQXLz7sjYqvQtFQxzs83nxgx?usp=drive_link){: .btn .btn--primary}

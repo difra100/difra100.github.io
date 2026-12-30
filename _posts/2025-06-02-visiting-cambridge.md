@@ -7,6 +7,7 @@ header:
 photos:
   - src: /assets/images/news/cambridge-computer-lab.jpg
     alt: "Computer Laboratory, University of Cambridge"
+summary: "Joining Prof. Pietro Liò's group, working on GraphRAG and GNNs."
 ---
 
 Starting 2nd June 2025, I began my period abroad for my Ph.D. I work at the Computer Laboratory of the **University of Cambridge** under the supervision of **Professor Pietro Liò**. My research revolves around the intersection of **GraphRAG** and **Graph Neural Networks**.

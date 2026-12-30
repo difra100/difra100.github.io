@@ -19,6 +19,8 @@ links:
 
 {% include project-header.html %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>GNNs predict links well when connected nodes are similar (homophily), but fail when connected nodes are <em>different</em> (heterophily).</p><p><span class="tldr__k">Idea</span>Treat GNN layers as a physical gradient flow that can attract <em>or</em> repel neighbours, and read links out from the edge gradients.</p><p><span class="tldr__k">Result</span>A simple, constant-parameter model that beats far heavier subgraph methods (ELPH, NCNC) by up to 12.4% on heterophilic graphs.</p></div>
 
 <div class="stat-row">
@@ -54,3 +56,5 @@ I developed **GRAFF-LP**, a framework that treats GNN layers as a discretization
 ![AUC comparison]({{ '/assets/images/portfolio/graff-lp-auc.png' | relative_url }}){: .align-center style="max-width: 520px"}
 
 Presented at **IJCNN 2025** in Rome ([news]({{ '/news/2025/06/ijcnn-2025/' | relative_url }})).
+
+</details>

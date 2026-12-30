@@ -9,6 +9,10 @@ photos:
     alt: "Early-Exit GNNs poster at LOGML 2025"
   - src: /assets/images/news/logml-2025-talk.jpg
     alt: "Project presentation at LOGML 2025"
+summary: "A week of geometry and topology for ML at Imperial College London."
+buttons:
+  - label: "Early-Exit GNNs"
+    url: "/portfolio/early-exit-gnn/"
 ---
 
 From July 7–11, I had the opportunity to attend the **LOGML25 Summer School**, hosted at **Imperial College London**, a highly selective program focusing on the intersection of mathematics, geometry, topology, and their role in Machine Learning. Coming from an engineering background, I found it particularly enriching to deepen my understanding of mathematical concepts that I can now integrate into my research.

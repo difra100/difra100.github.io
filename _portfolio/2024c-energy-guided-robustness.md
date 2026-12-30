@@ -15,6 +15,8 @@ links:
 
 {% include project-header.html %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>GNNs are surprisingly robust to noisy labels, but nobody knew <em>why</em>.</p><p><span class="tldr__k">Idea</span>Robustness comes from smoothness, measured by the Dirichlet energy of the learned representations; we make it an explicit training objective.</p><p><span class="tldr__k">Result</span>Two smoothness-promoting strategies that make GNNs more robust to label noise, at no cost on clean data.</p></div>
 
 ## The question
@@ -36,3 +38,5 @@ Two training strategies to enhance robustness:
 Neither approach hurts performance in noise-free settings, supporting the hypothesis that the source of GNN robustness is their smoothness inductive bias.
 
 This line of work on noisy graph labels also led to the **IJCNN 2025 Competition: Learning with Noisy Graph Labels** ([ResearchGate](https://www.researchgate.net/publication/397634203_IJCNN_2025_Competition_Learning_with_Noisy_Graph_Labels)).
+
+</details>

@@ -9,6 +9,10 @@ photos:
     alt: "Title slide: RAG Beyond NLP at GMTD 2026"
   - src: /assets/images/news/gmtd-2026-talk.jpg
     alt: "Presenting PT-RAG at GMTD 2026"
+summary: "RAG beyond NLP: learning relevant context for cellular prediction."
+buttons:
+  - label: "Project page"
+    url: "/portfolio/pt-rag/"
 ---
 
 I gave a talk entitled **"RAG Beyond NLP: Learning Relevant Context for Cellular Prediction"** at [GMTD 2026](https://www.gmtd2026.org/), University of Cambridge.

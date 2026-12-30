@@ -13,6 +13,10 @@ photos:
     alt: "Walking through the PT-RAG results"
   - src: /assets/images/news/neurips-2026-sydney-banner.jpg
     alt: "NeurIPS 2026, Sydney"
+summary: "Poster session with my co-authors Andrea Rubbi and Rishabh Jain."
+buttons:
+  - label: "Project page"
+    url: "/portfolio/pt-rag/"
 ---
 
 In December I flew to **Sydney** for **NeurIPS 2026**, where we presented our paper **“Differentiable Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation”** at the poster session, together with my co-authors **Andrea Rubbi** and **Rishabh Jain**.

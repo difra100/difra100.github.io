@@ -19,6 +19,8 @@ links:
 
 {% include project-header.html %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>Re-rankers score each retrieved document in isolation, even though documents retrieved for the same query support or contradict each other.</p><p><span class="tldr__k">Idea</span>Connect the candidates into a sparse, query-induced graph and let a GNN re-rank them using their neighbours, at linear cost.</p><p><span class="tldr__k">Result</span>+5.2% AP on hard queries (TREC-DLHard), where dense self-attention re-rankers actually get worse.</p></div>
 
 <div class="stat-row">
@@ -47,3 +49,5 @@ I proposed **Graph Neural Re-Ranking (GNRR)**, which turns re-ranking into a gra
 - **Complementary signal:** self-attention re-ranking actually *degrades* AP on DLHard (−3.5% vs. TCT-ColBERT), suggesting that sparse corpus-graph structure provides a re-ranking signal that dense self-attention fails to capture.
 - **Architecture matters:** among the five GNN operators evaluated, the **GCN** variant is the only one that consistently improves over TCT-ColBERT across all three TREC benchmarks (DL19, DL20, DLHard).
 - **Efficiency:** GNN models need fewer parameters and lower per-query latency than self-attention at K = 1000, with linear rather than quadratic scaling.
+
+</details>

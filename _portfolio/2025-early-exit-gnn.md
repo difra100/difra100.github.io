@@ -16,6 +16,8 @@ links:
 
 {% include project-header.html %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>How deep should a GNN be? Too shallow and information never arrives; too deep and representations degrade, and the right depth differs for every node and task.</p><p><span class="tldr__k">Idea</span>Let each node (or graph) decide <em>when to stop</em>, with exit heads trained only on the task loss, on top of SAS-GNN, a provably stable backbone whose intermediate states stay informative at any depth.</p><p><span class="tldr__k">Result</span>The model goes deep when the task needs it and exits early when it doesn't: state-of-the-art on long-range shortest paths (MAE 0.065, over 100× better than the budget-driven early-exit baseline).</p></div>
 
 <div class="stat-row">
@@ -76,3 +78,5 @@ The depth budget *L* becomes an upper bound instead of a hyperparameter to tune:
 As a graph neural ODE, the backbone forgoes dropout and normalisation, which are what drive accuracy on some benchmarks (e.g. `Amazon Ratings`, `PascalVOC-SP`). An oracle analysis also shows that a better exit policy could unlock much more accuracy (e.g. 51.5 → 68.4 on `Amazon Ratings`), which remains an open question.
 
 I first presented this work at the poster session of the **LOGML 2025** summer school at Imperial College London ([news]({{ '/news/2025/07/logml-summer-school/' | relative_url }})). The current version extends it with the ECHO long-range benchmark, OGB-scale experiments and a full theoretical analysis.
+
+</details>

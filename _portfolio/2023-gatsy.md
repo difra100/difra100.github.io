@@ -19,6 +19,8 @@ links:
 
 {% include project-header.html %}
 
+<details class="more more--page" markdown="1"><summary></summary>
+
 <div class="tldr tldr--msg"><b>The message</b><p><span class="tldr__k">Problem</span>Music recommenders usually need rich, hand-crafted audio features for every artist, and those are expensive and often missing.</p><p><span class="tldr__k">Idea</span>Learn artist similarity from the <em>graph</em> of related artists with graph attention, so structure carries the signal.</p><p><span class="tldr__k">Result</span>Best nDCG (0.566 vs 0.502) with 46% fewer parameters than GraphSAGE, and only an 11% drop when the hand-crafted features are removed.</p></div>
 
 <div class="stat-row">
@@ -54,3 +56,5 @@ I introduced **GATSY**, a GNN framework designed to learn artist similarities by
 ![nDCG with random vs. hand-crafted features]({{ '/assets/images/portfolio/gatsy-ndcg.png' | relative_url }}){: .align-center style="max-width: 520px"}
 
 Presented at **IJCNN 2025** in Rome ([news]({{ '/news/2025/06/ijcnn-2025/' | relative_url }})).
+
+</details>

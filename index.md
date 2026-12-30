@@ -7,12 +7,7 @@ author_profile: true
 classes: home-page
 header:
   overlay_color: "#0b090a"
-  actions:
-    - label: "Publications"
-      url: "/publications/"
-    - label: "Portfolio"
-      url: "/portfolio/"
-excerpt: '<span class="hero-kicker">Andrea Giuseppe Di Francesco</span><span class="hero-topics"><span>Graph Neural Networks</span><span>GraphRAG &amp; multi-hop reasoning</span><span>Retrieval-Augmented Generation</span><span>Knowledge injection across modalities</span></span>'
+excerpt: '<img class="hero-avatar" src="/assets/images/profile.jpg" alt="Andrea Giuseppe Di Francesco"><span class="hero-kicker">Andrea Giuseppe Di Francesco</span><span class="hero-topics"><span>Graph Neural Networks</span><span>GraphRAG &amp; multi-hop reasoning</span><span>Retrieval-Augmented Generation</span><span>Knowledge injection across modalities</span></span>'
 ---
 
 <div class="now-box">
@@ -22,8 +17,10 @@ excerpt: '<span class="hero-kicker">Andrea Giuseppe Di Francesco</span><span cla
 
 ## About me
 
-I am a third-year **Ph.D. student in Data Science** at [Sapienza University of Rome](https://www.uniroma1.it/) ([DIAG](https://www.diag.uniroma1.it/)), supervised by Prof. [Fabrizio Silvestri](https://sites.google.com/diag.uniroma1.it/fabriziosilvestri/home) and Dr. [Franco Maria Nardini](https://hpc.isti.cnr.it/~nardini/) ([HPC Lab](https://hpc.isti.cnr.it/), [ISTI-CNR](https://www.isti.cnr.it/), Pisa). I was a visiting Ph.D. student in Prof. [Pietro Liò](https://www.cl.cam.ac.uk/~pl219/)'s group at the **University of Cambridge**.
-
+<p>Third-year <strong>Ph.D. student in Data Science</strong> at <a href="https://www.uniroma1.it/">Sapienza University of Rome</a>.</p>
+<details class="more"><summary></summary>
+<p>I am at <a href="https://www.diag.uniroma1.it/">DIAG</a>, supervised by Prof. <a href="https://sites.google.com/diag.uniroma1.it/fabriziosilvestri/home">Fabrizio Silvestri</a> and Dr. <a href="https://hpc.isti.cnr.it/~nardini/">Franco Maria Nardini</a> (<a href="https://hpc.isti.cnr.it/">HPC Lab</a>, <a href="https://www.isti.cnr.it/">ISTI-CNR</a>, Pisa). I was a visiting Ph.D. student in Prof. <a href="https://www.cl.cam.ac.uk/~pl219/">Pietro Liò</a>'s group at the <strong>University of Cambridge</strong>.</p>
+</details>
 
 ## Research
 
@@ -31,24 +28,36 @@ I am a third-year **Ph.D. student in Data Science** at [Sapienza University of R
   <div class="story__step">
     <span class="story__when">2023 – 2025</span>
     <span class="story__title">Principled GNN design</span>
+    <p>GNNs built to fix known message-passing flaws.</p>
+    <details class="more"><summary></summary>
     <p>I started by building GNNs with architectural inductive biases against known message-passing flaws: physics-inspired dynamics for <a href="{{ '/portfolio/link-prediction-pignn/' | relative_url }}">link prediction under heterophily</a> (IJCNN 2025) and GNNs that <a href="{{ '/portfolio/early-exit-gnn/' | relative_url }}">learn how deep to go</a>.</p>
+    </details>
   </div>
   <div class="story__step">
     <span class="story__when">2025</span>
     <span class="story__title">The “GNN crisis”</span>
+    <p>Well-tuned classic GNNs match most new architectures, so I moved to problems where graphs are truly needed.</p>
+    <details class="more"><summary></summary>
     <p>A series of papers showed that well-tuned classic GNNs match most specialised architectures, on <a href="https://arxiv.org/abs/2406.08993">node-level</a> and <a href="https://arxiv.org/abs/2502.09263">graph-level</a> tasks, that our <a href="https://arxiv.org/abs/2502.14546">benchmarks</a> often fail to measure real progress, and that many <a href="https://arxiv.org/abs/2505.15547">common beliefs</a> about over-smoothing, over-squashing and heterophily need revisiting. This is what made me stop designing new architectures for their own sake.</p>
     <p>Instead, I moved to problems where GNNs are actually needed: where the <strong>topology</strong> carries the answer and <strong>multi-hop reasoning</strong> cannot be captured by simple dense embeddings, and, more generally, to the question of <strong>how to inject external knowledge into other models</strong>.</p>
+    </details>
   </div>
   <div class="story__step story__step--fork">
     <span class="story__when">2025 – now · two parallel lines</span>
     <div class="story__fork">
       <div class="story__branch">
         <span class="story__title">GNNs for GraphRAG</span>
-        <p>Multi-hop question answering over knowledge graphs. Feeding GNN graph encoders to LLMs turned out to be fragile: graph tokens <a href="{{ '/portfolio/token-collapse/' | relative_url }}">collapse</a> to the same vector for every question (ICLR 2027). GNNs are instead effective at <a href="{{ '/portfolio/graph-neural-reranking/' | relative_url }}">re-ranking documents</a> through the graph that connects them (AIxIA 2026).</p>
+        <p>GNNs for multi-hop question answering with LLMs.</p>
+        <details class="more"><summary></summary>
+        <p>Feeding GNN graph encoders to LLMs turned out to be fragile: graph tokens <a href="{{ '/portfolio/token-collapse/' | relative_url }}">collapse</a> to the same vector for every question (ICLR 2027). GNNs are instead effective at <a href="{{ '/portfolio/graph-neural-reranking/' | relative_url }}">re-ranking documents</a> through the graph that connects them (AIxIA 2026).</p>
+        </details>
       </div>
       <div class="story__branch">
         <span class="story__title">Learned retrieval beyond text</span>
+        <p>Learning which knowledge to retrieve, beyond text.</p>
+        <details class="more"><summary></summary>
         <p>Deciding which external knowledge is relevant is just as hard in other modalities. In cellular biology, <a href="{{ '/portfolio/pt-rag/' | relative_url }}">PT-RAG</a> (NeurIPS 2026) learns which gene perturbations to retrieve through the prediction task itself.</p>
+        </details>
       </div>
     </div>
   </div>

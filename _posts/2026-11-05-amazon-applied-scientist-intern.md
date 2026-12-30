@@ -9,6 +9,7 @@ photos:
     alt: "At the Amazon office in Madrid"
   - src: /assets/images/news/amazon-badge.jpg
     alt: "First day at Amazon"
+summary: "Six months with the Amazon Books Science team."
 ---
 
 Excited to share that I've started a new position as an **Applied Scientist Intern at Amazon in Madrid**! 🇪🇸
