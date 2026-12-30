@@ -34,7 +34,7 @@
   year: 2026
   title: "Cross-Document Neural Re-Ranking via Query-Induced Subgraphs"
   project: /portfolio/graph-neural-reranking/
-  authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Nicola Tonellotto, Fabrizio Silvestri"
+  authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Federico Siciliano, Nicola Tonellotto, Fabrizio Silvestri"
   links:
     - name: "arXiv:2406.11720"
       url: "https://arxiv.org/abs/2406.11720"

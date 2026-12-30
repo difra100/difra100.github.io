@@ -4,7 +4,7 @@ permalink: /portfolio/graph-neural-reranking/
 date: 2024-06-17
 venue: "AIxIA 2026"
 role: "First author"
-authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Nicola Tonellotto, Fabrizio Silvestri"
+authors: "Andrea Giuseppe Di Francesco, Christian Maria Giannetti, Federico Siciliano, Nicola Tonellotto, Fabrizio Silvestri"
 excerpt: "Retrieved documents are not independent: a GNN re-ranks them over a sparse query-induced graph, at linear cost."
 header:
   teaser: /assets/images/portfolio/gnrr-pipeline.png
@@ -49,5 +49,7 @@ I proposed **Graph Neural Re-Ranking (GNRR)**, which turns re-ranking into a gra
 - **Complementary signal:** self-attention re-ranking actually *degrades* AP on DLHard (−3.5% vs. TCT-ColBERT), suggesting that sparse corpus-graph structure provides a re-ranking signal that dense self-attention fails to capture.
 - **Architecture matters:** among the five GNN operators evaluated, the **GCN** variant is the only one that consistently improves over TCT-ColBERT across all three TREC benchmarks (DL19, DL20, DLHard).
 - **Efficiency:** GNN models need fewer parameters and lower per-query latency than self-attention at K = 1000, with linear rather than quadratic scaling.
+
+Presented at **AIxIA 2026** in Perugia ([news]({{ '/news/2026/10/aixia-2026-perugia/' | relative_url }})).
 
 </details>

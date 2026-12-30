@@ -37,6 +37,6 @@ Two training strategies to enhance robustness:
 
 Neither approach hurts performance in noise-free settings, supporting the hypothesis that the source of GNN robustness is their smoothness inductive bias.
 
-This line of work on noisy graph labels also led to the **IJCNN 2025 Competition: Learning with Noisy Graph Labels** ([ResearchGate](https://www.researchgate.net/publication/397634203_IJCNN_2025_Competition_Learning_with_Noisy_Graph_Labels)).
+This line of work on noisy graph labels also led to the **IJCNN 2025 Competition: Learning with Noisy Graph Labels** ([ResearchGate](https://www.researchgate.net/publication/397634203_IJCNN_2025_Competition_Learning_with_Noisy_Graph_Labels)), which I presented at IJCNN 2025 in Rome ([news]({{ '/news/2025/06/ijcnn-2025/' | relative_url }})).
 
 </details>
